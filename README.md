@@ -190,8 +190,6 @@ The repository currently demonstrates the application implementation. Automated 
 ## Author
 
 **Ofentse Lebani**  
-BSc (Hons) Computer Systems Engineering – First Class Honours  
-Botswana Accountancy College
 
 GitHub: https://github.com/Sheriff12-creator
 
